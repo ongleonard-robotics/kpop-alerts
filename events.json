@@ -1,12 +1,27 @@
 {
- "updated": "27 Nov 2026",
+ "updated": "29 Nov 2026",
  "statuses": {
-  "on_sale": "Tickets on sale via official platform, confirmed by 2+ sources",
-  "announced": "Announced by a reliable outlet; check ticketing",
+  "on_sale": "Tickets on sale on an official platform",
+  "announced": "Announced by a reliable outlet or the artist",
   "tba": "City announced, date not set",
   "unverified": "Only one fan or aggregator listing found"
  },
  "events": [
+  {
+   "artist": "NMIXX",
+   "tour": "1st World Tour Finale",
+   "date": "2026-11-27",
+   "venue": "INSPIRE Arena",
+   "city": "Incheon",
+   "country": "South Korea",
+   "status": "unverified",
+   "tickets": "",
+   "source": "https://kpopofficial.com/schedule/asia/",
+   "endDate": "2026-11-29",
+   "genre": "K-pop",
+   "type": "Concert",
+   "wiki": "Nmixx"
+  },
   {
    "artist": "LE SSERAFIM",
    "tour": "Tour 'PUREFLOW'",
@@ -16,7 +31,16 @@
    "country": "Singapore",
    "status": "on_sale",
    "tickets": "https://ticketmaster.sg/activity/detail/26sg_lsf",
-   "source": "https://www.harpersbazaar.com.sg/lifestyle/kpop-concerts-singapore"
+   "source": "https://www.harpersbazaar.com.sg/lifestyle/kpop-concerts-singapore",
+   "genre": "K-pop",
+   "type": "Concert",
+   "wiki": "Le Sserafim",
+   "prices": {
+    "currency": "SGD",
+    "min": 198,
+    "note": "From price",
+    "source": "https://www.asiaone.com/entertainment/concert-calendar-2026-singapore"
+   }
   },
   {
    "artist": "BABYMONSTER",
@@ -28,186 +52,38 @@
    "status": "on_sale",
    "tickets": "https://ticketmaster.sg/activity/detail/26sg_babymonster",
    "source": "https://www.harpersbazaar.com.sg/lifestyle/kpop-concerts-singapore",
-   "endDate": "2026-11-29"
+   "endDate": "2026-11-29",
+   "genre": "K-pop",
+   "type": "Concert",
+   "wiki": "Babymonster",
+   "prices": {
+    "currency": "SGD",
+    "min": 168,
+    "note": "Before booking fee. 28 Nov sold out.",
+    "source": "https://shioklist.sg/stories/concerts-in-singapore",
+    "max": 358
+   }
   },
   {
-   "artist": "Yesung",
-   "tour": "10th Anniversary Tour 'About the Things We Called Ordinary'",
-   "date": "2026-12-05",
-   "venue": "Venue TBA",
-   "city": "Singapore",
-   "country": "Singapore",
-   "status": "unverified",
-   "tickets": "",
-   "source": "https://kbeatssg.net/event-schedules/",
-   "note": "Date from one fan calendar only"
-  },
-  {
-   "artist": "BTS",
-   "tour": "World Tour 'ARIRANG'",
-   "date": "2026-12-17",
-   "venue": "National Stadium",
-   "city": "Singapore",
-   "country": "Singapore",
-   "status": "on_sale",
-   "tickets": "https://ticketmaster.sg/activity/detail/26sg_bts",
-   "source": "https://www.harpersbazaar.com.sg/lifestyle/kpop-concerts-singapore",
-   "endDate": "2026-12-22",
-   "note": "17, 19, 20, 22 Dec · reported sold out"
-  },
-  {
-   "artist": "Highlight",
-   "tour": "The Kallang Countdown 2027",
-   "date": "2026-12-31",
-   "venue": "Stadium Roar, The Kallang",
-   "city": "Singapore",
-   "country": "Singapore",
-   "status": "unverified",
-   "tickets": "https://www.thekallang.com.sg/en/things-to-do/events/the-kallang-countdown-2027-concert.html",
-   "source": "https://shioklist.sg/stories/concerts-in-singapore",
-   "note": "From S$28"
-  },
-  {
-   "artist": "QWER",
-   "tour": "2nd Tour 'ROCKATION: ROCKET LAUNCH!!'",
-   "date": "2027-01-08",
-   "venue": "Venue TBA",
-   "city": "Singapore",
-   "country": "Singapore",
-   "status": "unverified",
-   "tickets": "",
-   "source": "https://kbeatssg.net/event-schedules/",
-   "endDate": "2027-01-09",
-   "note": "Date from one fan calendar only"
-  },
-  {
-   "artist": "Doh Kyung Soo",
-   "tour": "Concert Tour 'DAY OFF'",
-   "date": "2027-01-09",
-   "venue": "Singapore Indoor Stadium",
+   "artist": "Mahiru",
+   "tour": "Singapore debut show",
+   "date": "2026-11-29",
+   "venue": "Victoria Theatre",
    "city": "Singapore",
    "country": "Singapore",
    "status": "on_sale",
-   "tickets": "https://ticketmaster.sg/activity/detail/27sg_dohkyungsoo",
-   "source": "https://www.harpersbazaar.com.sg/lifestyle/kpop-concerts-singapore"
-  },
-  {
-   "artist": "BOYNEXTDOOR",
-   "tour": "Tour 'KNOCK ON Vol.2'",
-   "date": "2027-01-23",
-   "venue": "Singapore Indoor Stadium",
-   "city": "Singapore",
-   "country": "Singapore",
-   "status": "on_sale",
-   "tickets": "https://ticketmaster.sg/",
-   "source": "https://www.harpersbazaar.com.sg/lifestyle/kpop-concerts-singapore"
-  },
-  {
-   "artist": "Young K",
-   "tour": "Solo Tour 'YOUNGEST'",
-   "date": "2027-01-23",
-   "venue": "The Star Theatre",
-   "city": "Singapore",
-   "country": "Singapore",
-   "status": "on_sale",
-   "tickets": "https://ticketmaster.sg/activity/detail/27sg_youngk",
-   "source": "https://www.harpersbazaar.com.sg/lifestyle/kpop-concerts-singapore"
-  },
-  {
-   "artist": "FLARE U",
-   "tour": "Fancon Tour 'Where U'RE'",
-   "date": "2027-01-23",
-   "venue": "Venue TBA",
-   "city": "Singapore",
-   "country": "Singapore",
-   "status": "unverified",
-   "tickets": "",
-   "source": "https://kbeatssg.net/event-schedules/",
-   "note": "Fan meeting"
-  },
-  {
-   "artist": "KATSEYE",
-   "tour": "The Wildworld Tour",
-   "date": "2027-02-10",
-   "venue": "Singapore Indoor Stadium",
-   "city": "Singapore",
-   "country": "Singapore",
-   "status": "unverified",
-   "tickets": "https://ticketmaster.sg/",
-   "source": "https://shioklist.sg/stories/concerts-in-singapore",
-   "note": "HYBE x Geffen group"
-  },
-  {
-   "artist": "AKMU",
-   "tour": "Asia Tour 2027 [AKDONGDEUL]",
-   "date": "2027-02-19",
-   "venue": "Venue TBA",
-   "city": "Singapore",
-   "country": "Singapore",
-   "status": "unverified",
-   "tickets": "",
-   "source": "https://kbeatssg.net/event-schedules/",
-   "note": "Date from one fan calendar only"
-  },
-  {
-   "artist": "Stray Kids",
-   "tour": "World Tour 'RUN IT'",
-   "date": "2027-03-06",
-   "venue": "Singapore Indoor Stadium",
-   "city": "Singapore",
-   "country": "Singapore",
-   "status": "on_sale",
-   "tickets": "https://ticketmaster.sg/",
-   "source": "https://www.harpersbazaar.com.sg/lifestyle/kpop-concerts-singapore",
-   "endDate": "2027-03-07"
-  },
-  {
-   "artist": "IU",
-   "tour": "2027 IU World Tour",
-   "date": "2027-03-06",
-   "venue": "National Stadium",
-   "city": "Singapore",
-   "country": "Singapore",
-   "status": "unverified",
-   "tickets": "",
-   "source": "https://www.harpersbazaar.com.sg/lifestyle/kpop-concerts-singapore",
-   "endDate": "2027-03-07",
-   "note": "Ticketing not yet announced"
-  },
-  {
-   "artist": "ENHYPEN",
-   "tour": "World Tour 'BLOOD SAGA'",
-   "date": "2027-03-14",
-   "venue": "National Stadium",
-   "city": "Singapore",
-   "country": "Singapore",
-   "status": "on_sale",
-   "tickets": "https://ticketmaster.sg/activity/detail/27sg_enhypen",
-   "source": "https://www.harpersbazaar.com.sg/lifestyle/kpop-concerts-singapore"
-  },
-  {
-   "artist": "NEXZ",
-   "tour": "1st Asia Tour 'SAUCIN' THE WORLD'",
-   "date": "2027-04-24",
-   "venue": "The Star Theatre",
-   "city": "Singapore",
-   "country": "Singapore",
-   "status": "announced",
-   "tickets": "",
-   "source": "https://www.harpersbazaar.com.sg/lifestyle/kpop-concerts-singapore",
-   "note": "Ticketing not yet announced"
-  },
-  {
-   "artist": "NMIXX",
-   "tour": "1st World Tour Finale",
-   "date": "2026-11-27",
-   "venue": "INSPIRE Arena",
-   "city": "Incheon",
-   "country": "South Korea",
-   "status": "unverified",
-   "tickets": "",
-   "source": "https://kpopofficial.com/schedule/asia/",
-   "endDate": "2026-11-29"
+   "genre": "J-pop",
+   "tickets": "https://ticketmaster.sg/activity/detail/26sg_mahiru",
+   "source": "https://www.asiaone.com/entertainment/concert-calendar-2026-singapore",
+   "note": "Japanese R&B singer-songwriter",
+   "prices": {
+    "currency": "SGD",
+    "min": 118,
+    "note": "From price",
+    "source": "https://www.asiaone.com/entertainment/concert-calendar-2026-singapore"
+   },
+   "type": "Concert",
+   "wiki": ""
   },
   {
    "artist": "ENHYPEN",
@@ -219,7 +95,10 @@
    "status": "unverified",
    "tickets": "",
    "source": "https://kpopofficial.com/schedule/asia/",
-   "endDate": "2026-12-02"
+   "endDate": "2026-12-02",
+   "genre": "K-pop",
+   "type": "Concert",
+   "wiki": "Enhypen"
   },
   {
    "artist": "BTS",
@@ -232,7 +111,31 @@
    "tickets": "",
    "source": "https://kpopofficial.com/schedule/asia/",
    "endDate": "2026-12-06",
-   "note": "3, 5, 6 Dec"
+   "note": "3, 5, 6 Dec",
+   "genre": "K-pop",
+   "type": "Concert",
+   "wiki": "BTS"
+  },
+  {
+   "artist": "Yesung",
+   "tour": "10th Anniversary Tour 'About the Things We Called Ordinary'",
+   "date": "2026-12-05",
+   "venue": "The Theatre at Mediacorp",
+   "city": "Singapore",
+   "country": "Singapore",
+   "status": "on_sale",
+   "tickets": "https://ticketmaster.sg/activity/detail/26sg_yesung",
+   "source": "https://www.asiaone.com/entertainment/concert-calendar-2026-singapore",
+   "note": "",
+   "genre": "K-pop",
+   "type": "Concert",
+   "wiki": "Yesung",
+   "prices": {
+    "currency": "SGD",
+    "min": 168,
+    "note": "From price",
+    "source": "https://www.asiaone.com/entertainment/concert-calendar-2026-singapore"
+   }
   },
   {
    "artist": "LE SSERAFIM",
@@ -244,7 +147,10 @@
    "status": "unverified",
    "tickets": "",
    "source": "https://kpopofficial.com/schedule/asia/",
-   "endDate": "2026-12-06"
+   "endDate": "2026-12-06",
+   "genre": "K-pop",
+   "type": "Concert",
+   "wiki": "Le Sserafim"
   },
   {
    "artist": "Stray Kids",
@@ -255,7 +161,25 @@
    "country": "Hong Kong",
    "status": "unverified",
    "tickets": "",
-   "source": "https://kpopofficial.com/schedule/asia/"
+   "source": "https://kpopofficial.com/schedule/asia/",
+   "genre": "K-pop",
+   "type": "Concert",
+   "wiki": "Stray Kids"
+  },
+  {
+   "artist": "YOASOBI",
+   "tour": "Dome & Stadium Tour 'SUPER PLANET'",
+   "date": "2026-12-05",
+   "endDate": "2026-12-06",
+   "venue": "Tokyo Dome",
+   "city": "Tokyo",
+   "country": "Japan",
+   "status": "unverified",
+   "genre": "J-pop",
+   "source": "https://sg.trip.com/guide/events/yoasobi-concert-singapore-2027.html",
+   "type": "Concert",
+   "tickets": "",
+   "wiki": "Yoasobi"
   },
   {
    "artist": "BTS",
@@ -267,7 +191,10 @@
    "status": "unverified",
    "tickets": "",
    "source": "https://kpopofficial.com/schedule/asia/",
-   "endDate": "2026-12-13"
+   "endDate": "2026-12-13",
+   "genre": "K-pop",
+   "type": "Concert",
+   "wiki": "BTS"
   },
   {
    "artist": "Stray Kids",
@@ -278,7 +205,53 @@
    "country": "Taiwan",
    "status": "unverified",
    "tickets": "",
-   "source": "https://kpopofficial.com/schedule/asia/"
+   "source": "https://kpopofficial.com/schedule/asia/",
+   "genre": "K-pop",
+   "type": "Concert",
+   "wiki": "Stray Kids"
+  },
+  {
+   "artist": "Fifty Fifty",
+   "tour": "Fan-Con in Singapore",
+   "date": "2026-12-13",
+   "venue": "Capitol Theatre",
+   "city": "Singapore",
+   "country": "Singapore",
+   "status": "on_sale",
+   "type": "Fan concert",
+   "tickets": "https://ticketmaster.sg/activity/detail/26sg_fiftyfifty",
+   "source": "https://www.asiaone.com/entertainment/concert-calendar-2026-singapore",
+   "prices": {
+    "currency": "SGD",
+    "min": 138,
+    "note": "From price",
+    "source": "https://www.asiaone.com/entertainment/concert-calendar-2026-singapore"
+   },
+   "genre": "K-pop",
+   "wiki": "Fifty Fifty (group)"
+  },
+  {
+   "artist": "BTS",
+   "tour": "World Tour 'ARIRANG'",
+   "date": "2026-12-17",
+   "venue": "National Stadium",
+   "city": "Singapore",
+   "country": "Singapore",
+   "status": "on_sale",
+   "tickets": "https://ticketmaster.sg/activity/detail/26sg_bts",
+   "source": "https://www.harpersbazaar.com.sg/lifestyle/kpop-concerts-singapore",
+   "endDate": "2026-12-22",
+   "note": "17, 19, 20, 22 Dec · reported sold out",
+   "genre": "K-pop",
+   "type": "Concert",
+   "wiki": "BTS",
+   "prices": {
+    "currency": "SGD",
+    "min": 148,
+    "note": "Before booking fee. Sold out on Ticketmaster.",
+    "source": "https://shioklist.sg/stories/concerts-in-singapore",
+    "max": 388
+   }
   },
   {
    "artist": "TXT",
@@ -290,7 +263,10 @@
    "status": "unverified",
    "tickets": "",
    "source": "https://kpopofficial.com/schedule/asia/",
-   "endDate": "2026-12-20"
+   "endDate": "2026-12-20",
+   "genre": "K-pop",
+   "type": "Concert",
+   "wiki": "Tomorrow X Together"
   },
   {
    "artist": "ILLIT",
@@ -303,7 +279,10 @@
    "tickets": "",
    "source": "https://kpopofficial.com/schedule/asia/",
    "endDate": "2026-12-27",
-   "note": "23, 24, 26, 27 Dec"
+   "note": "23, 24, 26, 27 Dec",
+   "genre": "K-pop",
+   "type": "Concert",
+   "wiki": "Illit"
   },
   {
    "artist": "ENHYPEN",
@@ -315,7 +294,57 @@
    "status": "unverified",
    "tickets": "",
    "source": "https://kpopofficial.com/schedule/asia/",
-   "endDate": "2026-12-27"
+   "endDate": "2026-12-27",
+   "genre": "K-pop",
+   "type": "Concert",
+   "wiki": "Enhypen"
+  },
+  {
+   "artist": "BTS",
+   "tour": "World Tour 'ARIRANG'",
+   "date": "2026-12-26",
+   "endDate": "2026-12-27",
+   "venue": "Venue TBA",
+   "city": "Jakarta",
+   "country": "Indonesia",
+   "status": "announced",
+   "source": "https://www.timeout.com/asia/music/best-concerts-tours-asia",
+   "tickets": "https://ibighit.com/en/bts/tour/",
+   "genre": "K-pop",
+   "type": "Concert",
+   "wiki": "BTS"
+  },
+  {
+   "artist": "Highlight",
+   "tour": "The Kallang Countdown 2027",
+   "date": "2026-12-31",
+   "venue": "Stadium Roar, The Kallang",
+   "city": "Singapore",
+   "country": "Singapore",
+   "status": "on_sale",
+   "tickets": "https://bookmyshow.sg/en/e/TKC2027C",
+   "source": "https://shioklist.sg/stories/concerts-in-singapore",
+   "note": "Headlining The Kallang Countdown",
+   "genre": "K-pop",
+   "type": "Festival",
+   "wiki": "Highlight (band)",
+   "prices": {
+    "currency": "SGD",
+    "tiers": [
+     {
+      "name": "Ticket",
+      "price": 28
+     },
+     {
+      "name": "Ticket",
+      "price": 38
+     }
+    ],
+    "min": 28,
+    "max": 38,
+    "note": "Countdown festival entry",
+    "source": "https://shioklist.sg/stories/concerts-in-singapore"
+   }
   },
   {
    "artist": "TXT",
@@ -327,7 +356,47 @@
    "status": "announced",
    "tickets": "",
    "source": "https://www.soompi.com/article/1880039wpp/2027-k-pop-tour-masterlist-concerts-fan-meetings-and-more",
-   "endDate": "2027-01-08"
+   "endDate": "2027-01-08",
+   "genre": "K-pop",
+   "type": "Concert",
+   "wiki": "Tomorrow X Together"
+  },
+  {
+   "artist": "QWER",
+   "tour": "2nd Tour 'ROCKATION: ROCKET LAUNCH!!'",
+   "date": "2027-01-08",
+   "venue": "Venue TBA",
+   "city": "Singapore",
+   "country": "Singapore",
+   "status": "unverified",
+   "tickets": "",
+   "source": "https://kbeatssg.net/event-schedules/",
+   "endDate": "2027-01-09",
+   "note": "Not on any major Singapore listing yet",
+   "genre": "K-pop",
+   "type": "Concert",
+   "wiki": "QWER (band)"
+  },
+  {
+   "artist": "Doh Kyung Soo",
+   "tour": "Concert Tour 'DAY OFF'",
+   "date": "2027-01-09",
+   "venue": "Singapore Indoor Stadium",
+   "city": "Singapore",
+   "country": "Singapore",
+   "status": "on_sale",
+   "tickets": "https://ticketmaster.sg/activity/detail/27sg_dohkyungsoo",
+   "source": "https://www.harpersbazaar.com.sg/lifestyle/kpop-concerts-singapore",
+   "genre": "K-pop",
+   "type": "Concert",
+   "wiki": "Doh Kyung-soo",
+   "prices": {
+    "currency": "SGD",
+    "min": 238,
+    "note": "Before booking fee",
+    "source": "https://shioklist.sg/stories/concerts-in-singapore",
+    "max": 328
+   }
   },
   {
    "artist": "BABYMONSTER",
@@ -338,7 +407,10 @@
    "country": "Hong Kong",
    "status": "announced",
    "tickets": "",
-   "source": "https://www.soompi.com/article/1880039wpp/2027-k-pop-tour-masterlist-concerts-fan-meetings-and-more"
+   "source": "https://www.soompi.com/article/1880039wpp/2027-k-pop-tour-masterlist-concerts-fan-meetings-and-more",
+   "genre": "K-pop",
+   "type": "Concert",
+   "wiki": "Babymonster"
   },
   {
    "artist": "BIGBANG",
@@ -349,7 +421,39 @@
    "country": "Malaysia",
    "status": "announced",
    "tickets": "",
-   "source": "https://www.soompi.com/article/1880039wpp/2027-k-pop-tour-masterlist-concerts-fan-meetings-and-more"
+   "source": "https://www.soompi.com/article/1880039wpp/2027-k-pop-tour-masterlist-concerts-fan-meetings-and-more",
+   "genre": "K-pop",
+   "type": "Concert",
+   "wiki": "BigBang (South Korean band)"
+  },
+  {
+   "artist": "YOASOBI",
+   "tour": "Dome & Stadium Tour 'SUPER PLANET'",
+   "date": "2027-01-09",
+   "endDate": "2027-01-10",
+   "venue": "Taipei Dome",
+   "city": "Taipei",
+   "country": "Taiwan",
+   "status": "unverified",
+   "genre": "J-pop",
+   "source": "https://www.cdjapan.co.jp/feature/J-POP-Goes-Global-2026",
+   "type": "Concert",
+   "tickets": "",
+   "wiki": "Yoasobi"
+  },
+  {
+   "artist": "Fujii Kaze",
+   "tour": "Prema World Tour",
+   "date": "2027-01-09",
+   "venue": "Gocheok Sky Dome",
+   "city": "Seoul",
+   "country": "South Korea",
+   "status": "announced",
+   "genre": "J-pop",
+   "source": "https://www.cdjapan.co.jp/feature/J-POP-Goes-Global-2026",
+   "type": "Concert",
+   "tickets": "",
+   "wiki": "Fujii Kaze"
   },
   {
    "artist": "Stray Kids",
@@ -361,7 +465,10 @@
    "status": "announced",
    "tickets": "",
    "source": "https://www.soompi.com/article/1880039wpp/2027-k-pop-tour-masterlist-concerts-fan-meetings-and-more",
-   "endDate": "2027-01-17"
+   "endDate": "2027-01-17",
+   "genre": "K-pop",
+   "type": "Concert",
+   "wiki": "Stray Kids"
   },
   {
    "artist": "IU",
@@ -374,7 +481,10 @@
    "tickets": "",
    "source": "https://inmusicblog.com/k-pop/iu-2027-world-tour-dates-asia-australia/",
    "endDate": "2027-01-17",
-   "note": "Ticketing not yet announced"
+   "note": "Ticketing not yet announced",
+   "genre": "K-pop",
+   "type": "Concert",
+   "wiki": "IU (singer)"
   },
   {
    "artist": "ATEEZ",
@@ -387,7 +497,67 @@
    "tickets": "",
    "source": "https://www.koreatimes.co.kr/amp/entertainment/k-pop/20261012/ateez-announces-2027-world-tour-sets-january-kickoff-in-incheon",
    "endDate": "2027-01-24",
-   "note": "Tour opener"
+   "note": "Tour opener",
+   "genre": "K-pop",
+   "type": "Concert",
+   "wiki": "Ateez"
+  },
+  {
+   "artist": "BOYNEXTDOOR",
+   "tour": "Tour 'KNOCK ON Vol.2'",
+   "date": "2027-01-23",
+   "venue": "Singapore Indoor Stadium",
+   "city": "Singapore",
+   "country": "Singapore",
+   "status": "on_sale",
+   "tickets": "https://ticketmaster.sg/",
+   "source": "https://www.harpersbazaar.com.sg/lifestyle/kpop-concerts-singapore",
+   "genre": "K-pop",
+   "type": "Concert",
+   "wiki": "Boynextdoor",
+   "prices": {
+    "currency": "SGD",
+    "min": 188,
+    "note": "Before booking fee",
+    "source": "https://shioklist.sg/stories/concerts-in-singapore",
+    "max": 328
+   }
+  },
+  {
+   "artist": "Young K",
+   "tour": "Solo Tour 'YOUNGEST'",
+   "date": "2027-01-23",
+   "venue": "The Star Theatre",
+   "city": "Singapore",
+   "country": "Singapore",
+   "status": "on_sale",
+   "tickets": "https://ticketmaster.sg/activity/detail/27sg_youngk",
+   "source": "https://www.harpersbazaar.com.sg/lifestyle/kpop-concerts-singapore",
+   "genre": "K-pop",
+   "type": "Concert",
+   "wiki": "Young K",
+   "prices": {
+    "currency": "SGD",
+    "min": 148,
+    "note": "Before booking fee",
+    "source": "https://shioklist.sg/stories/concerts-in-singapore",
+    "max": 298
+   }
+  },
+  {
+   "artist": "FLARE U",
+   "tour": "Fancon Tour 'Where U'RE'",
+   "date": "2027-01-23",
+   "venue": "Venue TBA",
+   "city": "Singapore",
+   "country": "Singapore",
+   "status": "unverified",
+   "tickets": "",
+   "source": "https://kbeatssg.net/event-schedules/",
+   "note": "Fan meeting",
+   "genre": "K-pop",
+   "type": "Fan meeting",
+   "wiki": ""
   },
   {
    "artist": "ENHYPEN",
@@ -398,7 +568,30 @@
    "country": "Indonesia",
    "status": "announced",
    "tickets": "",
-   "source": "https://www.soompi.com/article/1880039wpp/2027-k-pop-tour-masterlist-concerts-fan-meetings-and-more"
+   "source": "https://www.soompi.com/article/1880039wpp/2027-k-pop-tour-masterlist-concerts-fan-meetings-and-more",
+   "genre": "K-pop",
+   "type": "Concert",
+   "wiki": "Enhypen"
+  },
+  {
+   "artist": "Kenshi Yonezu",
+   "tour": "World Tour 'GHOST'",
+   "date": "2027-01-29",
+   "endDate": "2027-01-30",
+   "venue": "Singapore Indoor Stadium",
+   "city": "Singapore",
+   "country": "Singapore",
+   "status": "announced",
+   "genre": "J-pop",
+   "tickets": "https://ticketmaster.sg/",
+   "source": "https://shioklist.sg/stories/concerts-in-singapore",
+   "prices": {
+    "currency": "SGD",
+    "note": "Prices shown at checkout",
+    "source": "https://shioklist.sg/stories/concerts-in-singapore"
+   },
+   "type": "Concert",
+   "wiki": "Kenshi Yonezu"
   },
   {
    "artist": "TXT",
@@ -410,7 +603,10 @@
    "status": "announced",
    "tickets": "",
    "source": "https://www.soompi.com/article/1880039wpp/2027-k-pop-tour-masterlist-concerts-fan-meetings-and-more",
-   "endDate": "2027-01-31"
+   "endDate": "2027-01-31",
+   "genre": "K-pop",
+   "type": "Concert",
+   "wiki": "Tomorrow X Together"
   },
   {
    "artist": "IU",
@@ -422,7 +618,10 @@
    "status": "announced",
    "tickets": "",
    "source": "https://inmusicblog.com/k-pop/iu-2027-world-tour-dates-asia-australia/",
-   "endDate": "2027-01-31"
+   "endDate": "2027-01-31",
+   "genre": "K-pop",
+   "type": "Concert",
+   "wiki": "IU (singer)"
   },
   {
    "artist": "ATEEZ",
@@ -434,7 +633,10 @@
    "status": "announced",
    "tickets": "",
    "source": "https://www.koreatimes.co.kr/amp/entertainment/k-pop/20261012/ateez-announces-2027-world-tour-sets-january-kickoff-in-incheon",
-   "endDate": "2027-02-03"
+   "endDate": "2027-02-03",
+   "genre": "K-pop",
+   "type": "Concert",
+   "wiki": "Ateez"
   },
   {
    "artist": "ENHYPEN",
@@ -446,7 +648,30 @@
    "status": "announced",
    "tickets": "",
    "source": "https://www.soompi.com/article/1880039wpp/2027-k-pop-tour-masterlist-concerts-fan-meetings-and-more",
-   "endDate": "2027-02-07"
+   "endDate": "2027-02-07",
+   "genre": "K-pop",
+   "type": "Concert",
+   "wiki": "Enhypen"
+  },
+  {
+   "artist": "KATSEYE",
+   "tour": "The Wildworld Tour",
+   "date": "2027-02-10",
+   "venue": "Singapore Indoor Stadium",
+   "city": "Singapore",
+   "country": "Singapore",
+   "status": "unverified",
+   "tickets": "https://ticketmaster.sg/",
+   "source": "https://shioklist.sg/stories/concerts-in-singapore",
+   "note": "HYBE x Geffen group",
+   "genre": "K-pop",
+   "type": "Concert",
+   "wiki": "Katseye",
+   "prices": {
+    "currency": "SGD",
+    "note": "Prices shown at checkout",
+    "source": "https://shioklist.sg/stories/concerts-in-singapore"
+   }
   },
   {
    "artist": "BTS",
@@ -459,7 +684,10 @@
    "tickets": "",
    "source": "https://www.soompi.com/article/1880039wpp/2027-k-pop-tour-masterlist-concerts-fan-meetings-and-more",
    "endDate": "2027-02-13",
-   "note": "10, 12, 13 Feb"
+   "note": "10, 12, 13 Feb",
+   "genre": "K-pop",
+   "type": "Concert",
+   "wiki": "BTS"
   },
   {
    "artist": "ATEEZ",
@@ -471,7 +699,10 @@
    "status": "announced",
    "tickets": "",
    "source": "https://www.koreatimes.co.kr/amp/entertainment/k-pop/20261012/ateez-announces-2027-world-tour-sets-january-kickoff-in-incheon",
-   "endDate": "2027-02-14"
+   "endDate": "2027-02-14",
+   "genre": "K-pop",
+   "type": "Concert",
+   "wiki": "Ateez"
   },
   {
    "artist": "IU",
@@ -483,7 +714,25 @@
    "status": "announced",
    "tickets": "",
    "source": "https://inmusicblog.com/k-pop/iu-2027-world-tour-dates-asia-australia/",
-   "endDate": "2027-02-14"
+   "endDate": "2027-02-14",
+   "genre": "K-pop",
+   "type": "Concert",
+   "wiki": "IU (singer)"
+  },
+  {
+   "artist": "AKMU",
+   "tour": "Asia Tour 2027 [AKDONGDEUL]",
+   "date": "2027-02-19",
+   "venue": "The Star Theatre",
+   "city": "Singapore",
+   "country": "Singapore",
+   "status": "unverified",
+   "tickets": "",
+   "source": "https://kbeatssg.net/event-schedules/",
+   "note": "Venue from a fan account",
+   "genre": "K-pop",
+   "type": "Concert",
+   "wiki": "AKMU"
   },
   {
    "artist": "BTS",
@@ -495,7 +744,74 @@
    "status": "announced",
    "tickets": "",
    "source": "https://www.soompi.com/article/1880039wpp/2027-k-pop-tour-masterlist-concerts-fan-meetings-and-more",
-   "endDate": "2027-02-21"
+   "endDate": "2027-02-21",
+   "genre": "K-pop",
+   "type": "Concert",
+   "wiki": "BTS"
+  },
+  {
+   "artist": "YOASOBI",
+   "tour": "Dome & Stadium Tour 'SUPER PLANET'",
+   "date": "2027-02-20",
+   "venue": "National Stadium",
+   "city": "Singapore",
+   "country": "Singapore",
+   "status": "on_sale",
+   "genre": "J-pop",
+   "tickets": "https://yoasobi.sozolive.asia/",
+   "source": "https://geekculture.co/j-pop-sensation-yoasobi-makes-first-and-only-southeast-asia-stop-in-singapore-feb-2027/",
+   "note": "Only Southeast Asia stop",
+   "prices": {
+    "currency": "SGD",
+    "min": 108,
+    "max": 498,
+    "note": "Before booking fee",
+    "source": "https://geekculture.co/j-pop-sensation-yoasobi-makes-first-and-only-southeast-asia-stop-in-singapore-feb-2027/",
+    "tiers": [
+     {
+      "name": "Platinum VIP (seated)",
+      "price": 498
+     },
+     {
+      "name": "Cat 1 Gold (seated)",
+      "price": 288
+     },
+     {
+      "name": "VIP Priority Standing",
+      "price": 288
+     },
+     {
+      "name": "Cat 8 (restricted view)",
+      "price": 288
+     },
+     {
+      "name": "Cat 3",
+      "price": 238
+     },
+     {
+      "name": "VIP Standing",
+      "price": 238
+     },
+     {
+      "name": "Cat 4",
+      "price": 218
+     },
+     {
+      "name": "Cat 5",
+      "price": 188
+     },
+     {
+      "name": "General Standing",
+      "price": 168
+     },
+     {
+      "name": "Cat 7",
+      "price": 108
+     }
+    ]
+   },
+   "type": "Concert",
+   "wiki": "Yoasobi"
   },
   {
    "artist": "IU",
@@ -506,7 +822,31 @@
    "country": "Australia",
    "status": "announced",
    "tickets": "",
-   "source": "https://inmusicblog.com/k-pop/iu-2027-world-tour-dates-asia-australia/"
+   "source": "https://inmusicblog.com/k-pop/iu-2027-world-tour-dates-asia-australia/",
+   "genre": "K-pop",
+   "type": "Concert",
+   "wiki": "IU (singer)"
+  },
+  {
+   "artist": "milet",
+   "tour": "Asia Tour 2027",
+   "date": "2027-02-27",
+   "venue": "The Star Theatre",
+   "city": "Singapore",
+   "country": "Singapore",
+   "status": "announced",
+   "genre": "J-pop",
+   "tickets": "https://ticketmaster.sg/",
+   "source": "https://shioklist.sg/stories/concerts-in-singapore",
+   "prices": {
+    "currency": "SGD",
+    "min": 128,
+    "note": "Before booking fee",
+    "source": "https://shioklist.sg/stories/concerts-in-singapore",
+    "max": 248
+   },
+   "type": "Concert",
+   "wiki": "Milet (singer)"
   },
   {
    "artist": "BTS",
@@ -519,7 +859,48 @@
    "tickets": "",
    "source": "https://www.soompi.com/article/1880039wpp/2027-k-pop-tour-masterlist-concerts-fan-meetings-and-more",
    "endDate": "2027-03-07",
-   "note": "4, 6, 7 Mar"
+   "note": "4, 6, 7 Mar",
+   "genre": "K-pop",
+   "type": "Concert",
+   "wiki": "BTS"
+  },
+  {
+   "artist": "Stray Kids",
+   "tour": "World Tour 'RUN IT'",
+   "date": "2027-03-06",
+   "venue": "Singapore Indoor Stadium",
+   "city": "Singapore",
+   "country": "Singapore",
+   "status": "on_sale",
+   "tickets": "https://ticketmaster.sg/",
+   "source": "https://www.harpersbazaar.com.sg/lifestyle/kpop-concerts-singapore",
+   "endDate": "2027-03-07",
+   "genre": "K-pop",
+   "type": "Concert",
+   "wiki": "Stray Kids",
+   "prices": {
+    "currency": "SGD",
+    "min": 168,
+    "note": "Before booking fee",
+    "source": "https://shioklist.sg/stories/concerts-in-singapore",
+    "max": 378
+   }
+  },
+  {
+   "artist": "IU",
+   "tour": "2027 IU World Tour",
+   "date": "2027-03-06",
+   "venue": "National Stadium",
+   "city": "Singapore",
+   "country": "Singapore",
+   "status": "announced",
+   "tickets": "",
+   "source": "https://x.com/_IUofficial/status/2124518265695478076",
+   "endDate": "2027-03-07",
+   "note": "Confirmed by IU's official account. Ticketing not yet announced.",
+   "genre": "K-pop",
+   "type": "Concert",
+   "wiki": "IU (singer)"
   },
   {
    "artist": "BTS",
@@ -532,7 +913,31 @@
    "tickets": "",
    "source": "https://www.soompi.com/article/1880039wpp/2027-k-pop-tour-masterlist-concerts-fan-meetings-and-more",
    "endDate": "2027-03-16",
-   "note": "13, 14, 16 Mar"
+   "note": "13, 14, 16 Mar",
+   "genre": "K-pop",
+   "type": "Concert",
+   "wiki": "BTS"
+  },
+  {
+   "artist": "ENHYPEN",
+   "tour": "World Tour 'BLOOD SAGA'",
+   "date": "2027-03-14",
+   "venue": "National Stadium",
+   "city": "Singapore",
+   "country": "Singapore",
+   "status": "on_sale",
+   "tickets": "https://ticketmaster.sg/activity/detail/27sg_enhypen",
+   "source": "https://www.harpersbazaar.com.sg/lifestyle/kpop-concerts-singapore",
+   "genre": "K-pop",
+   "type": "Concert",
+   "wiki": "Enhypen",
+   "prices": {
+    "currency": "SGD",
+    "min": 168,
+    "note": "Before booking fee",
+    "source": "https://shioklist.sg/stories/concerts-in-singapore",
+    "max": 388
+   }
   },
   {
    "artist": "IU",
@@ -544,7 +949,25 @@
    "status": "announced",
    "tickets": "",
    "source": "https://www.soompi.com/article/1880039wpp/2027-k-pop-tour-masterlist-concerts-fan-meetings-and-more",
-   "endDate": "2027-03-28"
+   "endDate": "2027-03-28",
+   "genre": "K-pop",
+   "type": "Concert",
+   "wiki": "IU (singer)"
+  },
+  {
+   "artist": "IU",
+   "tour": "2027 IU World Tour",
+   "date": "2027-04-07",
+   "endDate": "2027-04-08",
+   "venue": "Venue TBA",
+   "city": "Tokyo",
+   "country": "Japan",
+   "status": "announced",
+   "source": "https://x.com/_IUofficial/status/2124518265695478076",
+   "genre": "K-pop",
+   "type": "Concert",
+   "tickets": "",
+   "wiki": "IU (singer)"
   },
   {
    "artist": "IU",
@@ -556,7 +979,40 @@
    "status": "announced",
    "tickets": "",
    "source": "https://www.soompi.com/article/1880039wpp/2027-k-pop-tour-masterlist-concerts-fan-meetings-and-more",
-   "endDate": "2027-04-18"
+   "endDate": "2027-04-18",
+   "genre": "K-pop",
+   "type": "Concert",
+   "wiki": "IU (singer)"
+  },
+  {
+   "artist": "NEXZ",
+   "tour": "1st Asia Tour 'SAUCIN' THE WORLD'",
+   "date": "2027-04-24",
+   "venue": "The Star Theatre",
+   "city": "Singapore",
+   "country": "Singapore",
+   "status": "announced",
+   "tickets": "",
+   "source": "https://www.harpersbazaar.com.sg/lifestyle/kpop-concerts-singapore",
+   "note": "Ticketing not yet announced",
+   "genre": "K-pop",
+   "type": "Concert",
+   "wiki": "Nexz"
+  },
+  {
+   "artist": "IU",
+   "tour": "2027 IU World Tour",
+   "date": "2027-04-24",
+   "endDate": "2027-04-25",
+   "venue": "Venue TBA",
+   "city": "Hong Kong",
+   "country": "Hong Kong",
+   "status": "announced",
+   "source": "https://x.com/_IUofficial/status/2124518265695478076",
+   "genre": "K-pop",
+   "type": "Concert",
+   "tickets": "",
+   "wiki": "IU (singer)"
   },
   {
    "artist": "IU",
@@ -568,7 +1024,11 @@
    "status": "announced",
    "tickets": "",
    "source": "https://inmusicblog.com/k-pop/iu-2027-world-tour-dates-asia-australia/",
-   "endDate": "2027-05-09"
+   "endDate": "2027-05-09",
+   "genre": "K-pop",
+   "type": "Concert",
+   "wiki": "IU (singer)"
   }
- ]
+ ],
+ "schema": "artist,tour,date,endDate?,venue,city,country,genre(K-pop|J-pop),type(Concert|Fan meeting|Fan concert|Festival),status,tickets,source,note?,wiki(Wikipedia title for photo),image?(photo/poster URL override),prices?{currency,min?,max?,tiers?[{name,price}],note,source}"
 }
